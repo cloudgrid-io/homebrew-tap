@@ -1,8 +1,8 @@
 class Grid < Formula
   desc "Build, ship, and run apps and agents on CloudGrid from your terminal"
   homepage "https://github.com/cloudgrid-io/cli"
-  url "https://registry.npmjs.org/@cloudgrid-io/cli/-/cli-0.27.0.tgz"
-  sha256 "59831923907a735baa3f24b4272e3dc5d74f876bb5a3c79f0dddfe1098002dbb"
+  url "https://registry.npmjs.org/@cloudgrid-io/cli/-/cli-0.29.0.tgz"
+  sha256 "5509ef52a9bd7203caba8c29a1eda0259ec9e0fded2ee0752a65f0ddb5f61e5f"
   license "MIT"
 
   depends_on "node"
